@@ -1,0 +1,8 @@
+{
+  "uuid": "herdr-indicator@tekiomo.github.io",
+  "name": "Herdr Indicator",
+  "description": "Shows the coding agents running in Herdr in the top bar, with a red dot while one needs you, or a blue dot while one has finished unseen. The menu lists them by status; click one to jump to it.",
+  "shell-version": ["50"],
+  "url": "https://github.com/tekiomo/gnome-herdr-indicator",
+  "version-name": "0.1.0"
+}

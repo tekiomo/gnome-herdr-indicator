@@ -1,0 +1,23 @@
+/* The theme puts padding and a margin on both sides of panel icons; this
+   icon goes without them. */
+#panel .panel-button.herdr-indicator .herdr-indicator-icon {
+  padding: 0;
+  margin: 0;
+}
+
+/* Sized to the icon (icon-size 1.091em): a 7.1 / 16 wide dot in the corner,
+   centred on the hole cut into herdr-indicator-badge-symbolic.svg. */
+.herdr-indicator-dot {
+  width: 0.484em;
+  height: 0.484em;
+  border-radius: 999px;
+}
+
+/* "Needs you" in Herdr. */
+.herdr-indicator-dot-blocked {
+  background-color: #e01b24;
+}
+
+.herdr-indicator-dot-done {
+  background-color: #3584e4;
+}
